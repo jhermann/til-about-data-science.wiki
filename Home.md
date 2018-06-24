@@ -1,6 +1,14 @@
-# Today I learned about Data Science…
+# Today I Learned about Data Science…
 
-## Data Manipulation
+## Online Resources
+
+### Training Materials
+…
+
+### Articles / Blog Posts
+…
+
+## Data Analysis
 
  * [[Pandas]]
 
