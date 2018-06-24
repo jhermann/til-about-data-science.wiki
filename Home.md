@@ -8,6 +8,10 @@
 ### Articles / Blog Posts
 …
 
+## Productivity & Tools
+
+ * [[Jupyter]]
+
 ## Data Analysis
 
  * [[Pandas]]
