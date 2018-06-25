@@ -14,6 +14,8 @@
 
 ## Data Analysis
 
+ * [[NumPy]]
+ * [[SciPy]]
  * [[Pandas]]
 
 ## Visualization
