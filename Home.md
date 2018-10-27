@@ -4,6 +4,7 @@
 
 ### Training Materials
  * [Foundations of Machine Learning](https://bloomberg.github.io/foml/) (Bloomberg) 
+ * [Designing Data Intensive Applications and its related books](https://anvaka.github.io/greview/ddia/1/)
 
 ### Articles / Blog Posts
 …
