@@ -3,8 +3,11 @@
 ## Online Resources
 
 ### Training Materials
- * [Foundations of Machine Learning](https://bloomberg.github.io/foml/) (Bloomberg) 
+ * [Foundations of Machine Learning](https://bloomberg.github.io/foml/) (Bloomberg)
  * [Designing Data Intensive Applications and its related books](https://anvaka.github.io/greview/ddia/1/)
+ * [How to Learn Machine Learning, the Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
+ * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
+
 
 ### Articles / Blog Posts
 …
@@ -29,4 +32,4 @@
  * [[Bokeh]] – An interactive visualization library that targets modern web browsers for presentation. Its goal is to provide elegant, concise construction of versatile graphics, and to extend this capability with high-performance interactivity over very large or streaming datasets. *Bokeh* can help anyone who would like to quickly and easily create interactive plots, dashboards, and data applications.
 
 ## Artificial Intelligence
-### Machine Learning* 
+### Machine Learning*
