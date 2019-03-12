@@ -12,7 +12,7 @@
 ### Articles / Blog Posts
 …
 
-## Other Resources
+### Other Resources
  * [/r/datascience Wiki](https://www.reddit.com/r/datascience/wiki/index)
 
 ## Productivity & Tools
