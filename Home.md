@@ -12,6 +12,9 @@
 ### Articles / Blog Posts
 …
 
+## Other Resources
+ * [/r/datascience Wiki](https://www.reddit.com/r/datascience/wiki/index)
+
 ## Productivity & Tools
 
  * [[Jupyter]] – _Project Jupyter_ exists to develop open-source software, open standards and services for interactive computing across dozens of programming languages.
