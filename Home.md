@@ -8,6 +8,8 @@
  * [How to Learn Machine Learning, the Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
  * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
 
+### Books
+* [Natural Language Processing with Python](https://www.nltk.org/book/) – Analyzing Text with the Natural Language Toolkit (free e-book)
 
 ### Articles / Blog Posts
 …
