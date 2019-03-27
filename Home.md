@@ -9,6 +9,9 @@
  * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
 
 ### Books
+* [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) – “Python Data Science Handbook” with the full text in Jupyter Notebooks.
+* [hangtwenty/dive-into-machine-learning](https://github.com/hangtwenty/dive-into-machine-learning) – Dive into Machine learning with Jupyter notebooks and scikit-learn.
+* [jupyter4edu/jupyter-edu-book](https://github.com/jupyter4edu/jupyter-edu-book) – A Handbook for teaching and learning with jupyter.
 * [Natural Language Processing with Python](https://www.nltk.org/book/) – Analyzing Text with the Natural Language Toolkit (free e-book)
 
 ### Articles / Blog Posts
