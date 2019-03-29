@@ -6,6 +6,7 @@
  * [Foundations of Machine Learning](https://bloomberg.github.io/foml/) (Bloomberg)
  * [Designing Data Intensive Applications and its related books](https://anvaka.github.io/greview/ddia/1/)
  * [How to Learn Machine Learning, the Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
+ * [Python Machine Learning Tutorials – Real Python](https://realpython.com/tutorials/machine-learning/)
  * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
 
 ### Books
