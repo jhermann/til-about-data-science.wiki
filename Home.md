@@ -8,6 +8,7 @@
  * [How to Learn Machine Learning, the Self-Starter Way](https://elitedatascience.com/learn-machine-learning)
  * [Python Machine Learning Tutorials – Real Python](https://realpython.com/tutorials/machine-learning/)
  * [A curated list of awesome Machine Learning frameworks, libraries and software](https://github.com/josephmisiti/awesome-machine-learning)
+ * [Machine Learning Courses by Andrew Ng](https://www.coursera.org/courses?query=machine%20learning%20andrew%20ng)
 
 ### Books
 * [jakevdp/PythonDataScienceHandbook](https://github.com/jakevdp/PythonDataScienceHandbook) – “Python Data Science Handbook” with the full text in Jupyter Notebooks.
